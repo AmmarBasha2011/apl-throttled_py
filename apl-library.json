@@ -1,0 +1,20 @@
+{
+  "name": "throttled_py",
+  "package": "throttled-py",
+  "version": "1.0.0",
+  "title": "مكتبة throttled_py — مكتبة throttled للغة APL للغة APL",
+  "description": "مكتبة throttled للغة APL. كلمات عربية للغة APL تلف حزمة throttled.",
+  "entry": "throttled_py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "throttled-py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "throttled_py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-throttled_py"
+}
